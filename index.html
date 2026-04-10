@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison Beauté — Luxury Beauty Salon</title>
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nude: '#D9B8A8',
+              gold: '#C8A97E',
+              cream: '#F7EFEA',
+              espresso: '#4A342E',
+            }
+          }
+        }
+      }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body class="h-full bg-white font-body text-espresso">
+  <div class="app-root w-full" id="app-root"><!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-cream">
+      <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
+        <div class="font-heading text-xl font-semibold tracking-wide text-espresso" id="nav-logo">
+          Maison Beauté
+        </div>
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium text-espresso/70"><a href="#services" class="hover:text-gold transition-colors">Services</a> <a href="#pricing" class="hover:text-gold transition-colors">Pricing</a> <a href="#testimonials" class="hover:text-gold transition-colors">Reviews</a> <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+        </div><a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="gold-shine text-white text-sm font-medium px-5 py-2.5 rounded-full hover:opacity-90 transition-opacity"> Book Now </a>
+      </div>
+    </nav><!-- Hero Section -->
+    <header class="hero-gradient pt-28 pb-20 md:pt-36 md:pb-28 relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 70% 30%, #C8A97E 0%, transparent 50%), radial-gradient(circle at 20% 80%, #D9B8A8 0%, transparent 40%);"></div>
+      <div class="max-w-6xl mx-auto px-5 relative z-10">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="text-center md:text-left">
+            <div class="fade-up fade-up-d1 inline-block mb-5"><span class="text-xs font-semibold tracking-[0.25em] uppercase text-gold bg-white/60 backdrop-blur-sm px-4 py-2 rounded-full">Premium Beauty Experience</span>
+          </div>
+          <h1 class="fade-up fade-up-d2 font-heading text-4xl sm:text-5xl lg:text-6xl font-semibold leading-tight text-espresso mb-6" id="hero-title">Reveal Your Beauty<br>
+          With Luxury Care</h1>
+          <p class="fade-up fade-up-d3 text-base sm:text-lg text-espresso/70 max-w-md mx-auto md:mx-0 mb-8 leading-relaxed" id="hero-subtitle">Where confidence meets elegance. Indulge in personalized beauty treatments crafted exclusively for the modern woman.</p>
+          <div class="fade-up fade-up-d4 flex flex-col sm:flex-row gap-4 justify-center md:justify-start"><a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="gold-shine text-white font-medium px-8 py-4 rounded-full text-base hover:opacity-90 transition-all inline-flex items-center justify-center gap-2" id="hero-cta"> <i data-lucide="message-circle" style="width:18px;height:18px;"></i> <span id="hero-cta-text">Book Your Appointment on WhatsApp</span> </a> <a href="#services" class="border-2 border-espresso/20 text-espresso font-medium px-8 py-4 rounded-full text-base hover:border-gold hover:text-gold transition-all inline-flex items-center justify-center gap-2"> Explore Services <i data-lucide="arrow-right" style="width:16px;height:16px;"></i> </a>
+          </div>
+          <div class="fade-up fade-up-d5 mt-10 flex items-center gap-6 justify-center md:justify-start text-sm text-espresso/60">
+            <div class="flex items-center gap-2">
+              <i data-lucide="award" style="width:16px;height:16px;" class="text-gold"></i> Certified Experts
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="star" style="width:16px;height:16px;" class="text-gold"></i> 5.0 Rated
+            </div>
+            <div class="flex items-center gap-2">
+              <i data-lucide="heart" style="width:16px;height:16px;" class="text-gold"></i> 2K+ Clients
+            </div>
+          </div>
+        </div><!-- Hero Visual -->
+        <div class="fade-up fade-up-d4 relative flex justify-center">
+          <div class="w-72 h-96 sm:w-80 sm:h-[28rem] rounded-[2rem] overflow-hidden relative shadow-2xl shadow-espresso/20">
+            <img 
+              src="./imagens/imagem-banner.png" 
+              alt="Luxury beauty woman"
+              class="w-full h-full object-cover rounded-[2rem]"
+            >
+          </div>
+        </div>  
+    </header><!-- Services Section -->
+    <section id="services" class="py-20 md:py-28 bg-white">
+      <div class="max-w-6xl mx-auto px-5">
+        <div class="text-center mb-16 scroll-reveal"><span class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-3 block">What We Offer</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-semibold text-espresso mb-4" id="services-title">Our Signature Services</h2>
+          <p class="text-espresso/60 max-w-lg mx-auto">Every treatment is a tailored experience designed to enhance your natural beauty.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"><!-- Gel Nails -->
+          <div class="scroll-reveal bg-cream rounded-2xl p-7 card-hover cursor-pointer group">
+            <div class="w-14 h-14 rounded-xl gold-shine flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <img 
+                src="./imagens/destaque_unha.png"
+                alt="Gel nails service"
+                class="w-14 h-14 rounded-xl object-cover"
+              >
+            </div>
+            <h3 class="font-heading text-lg font-semibold mb-2 text-espresso">Gel Nails</h3>
+            <p class="text-sm text-espresso/60 leading-relaxed">Long-lasting, chip-free perfection with premium gel formulas and trending designs.</p>
+            <div class="mt-4 text-gold text-sm font-medium flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+              Learn more <i data-lucide="arrow-right" style="width:14px;height:14px;"></i>
+            </div>
+          </div>
+          <!-- Eyelash Extensions -->
+          <div class="scroll-reveal bg-cream rounded-2xl p-7 card-hover cursor-pointer group" style="transition-delay:0.1s;">
+            <div class="w-14 h-14 rounded-xl gold-shine flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <img 
+                src="./imagens/destaque_cilios.png"
+                alt="Eyelash extensions"
+                class="w-14 h-14 rounded-xl object-cover"
+              >
+            </div>
+            <h3 class="font-heading text-lg font-semibold mb-2 text-espresso">Eyelash Extensions</h3>
+            <p class="text-sm text-espresso/60 leading-relaxed">Volume, classic, or hybrid lashes for a captivating, effortless gaze every day.</p>
+            <div class="mt-4 text-gold text-sm font-medium flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+              Learn more <i data-lucide="arrow-right" style="width:14px;height:14px;"></i>
+            </div>
+          </div><!-- Brow Design -->
+          <div class="scroll-reveal bg-cream rounded-2xl p-7 card-hover cursor-pointer group" style="transition-delay:0.2s;">
+            <div class="w-14 h-14 rounded-xl gold-shine flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <img 
+                src="./imagens/destaque_sobrancelha.png"
+                alt="Brow design"
+                class="w-14 h-14 rounded-xl object-cover"
+              >
+            </div>
+            <h3 class="font-heading text-lg font-semibold mb-2 text-espresso">Brow Design</h3>
+            <p class="text-sm text-espresso/60 leading-relaxed">Sculpted, defined brows through lamination, tinting, and precision shaping.</p>
+            <div class="mt-4 text-gold text-sm font-medium flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+              Learn more <i data-lucide="arrow-right" style="width:14px;height:14px;"></i>
+            </div>
+          </div><!-- Facial Skincare -->
+          <div class="scroll-reveal bg-cream rounded-2xl p-7 card-hover cursor-pointer group" style="transition-delay:0.3s;">
+            <div class="w-14 h-14 rounded-xl gold-shine flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <img 
+                src="./imagens/destaque_pele.png"
+                alt="Facial skincare"
+                class="w-14 h-14 rounded-xl object-cover"
+              >
+            </div>
+            <h3 class="font-heading text-lg font-semibold mb-2 text-espresso">Facial Skincare</h3>
+            <p class="text-sm text-espresso/60 leading-relaxed">Deep cleansing, hydrating facials that restore your skin's luminous, youthful glow.</p>
+            <div class="mt-4 text-gold text-sm font-medium flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+              Learn more <i data-lucide="arrow-right" style="width:14px;height:14px;"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-20 md:py-28 bg-white">
+      <div class="max-w-6xl mx-auto px-5">
+        <div class="text-center mb-16 scroll-reveal"><span class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-3 block">Our Promise</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-semibold text-espresso mb-4" id="why-title">Why Women Trust Us</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="scroll-reveal text-center">
+          <div class="w-16 h-16 mx-auto rounded-full bg-cream flex items-center justify-center mb-4"><i data-lucide="award" class="text-gold" style="width:28px;height:28px;"></i>
+          </div>
+          <h3 class="font-heading text-base font-semibold mb-2">Certified Professionals</h3>
+          <p class="text-sm text-espresso/60">Licensed beauty experts with years of specialized training.</p>
+        </div>
+        <div class="scroll-reveal text-center" style="transition-delay:0.1s;">
+          <div class="w-16 h-16 mx-auto rounded-full bg-cream flex items-center justify-center mb-4"><i data-lucide="gem" class="text-gold" style="width:28px;height:28px;"></i>
+          </div>
+          <h3 class="font-heading text-base font-semibold mb-2">Premium Products</h3>
+        <p class="text-sm text-espresso/60">Only the finest, cruelty-free brands for your skin and nails.</p>
+        </div>
+        <div class="scroll-reveal text-center" style="transition-delay:0.2s;">
+        <div class="w-16 h-16 mx-auto rounded-full bg-cream flex items-center justify-center mb-4"><i data-lucide="user-check" class="text-gold" style="width:28px;height:28px;"></i>
+        </div>
+        <h3 class="font-heading text-base font-semibold mb-2">Personalized Service</h3>
+        <p class="text-sm text-espresso/60">Every treatment tailored uniquely to your features and style.</p>
+        </div>
+        <div class="scroll-reveal text-center" style="transition-delay:0.3s;">
+        <div class="w-16 h-16 mx-auto rounded-full bg-cream flex items-center justify-center mb-4"><i data-lucide="zap" class="text-gold" style="width:28px;height:28px;"></i>
+        </div>
+        <h3 class="font-heading text-base font-semibold mb-2">Same Day Booking</h3>
+        <p class="text-sm text-espresso/60">Book via WhatsApp and get pampered today — no waiting.</p>
+        </div>
+      </div>
+      </div>
+    </section>
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 md:py-28 bg-cream">
+      <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center mb-16 scroll-reveal"><span class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-3 block">Client Love</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-semibold text-espresso mb-4">What Our Clients Say</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="scroll-reveal bg-white rounded-2xl p-7 shadow-sm card-hover">
+        <div class="flex gap-1 mb-4"><i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i>
+        </div>
+        <p class="text-sm text-espresso/70 leading-relaxed mb-5 italic">"Absolutely in love with my lash extensions! They look so natural yet glamorous. The attention to detail here is unmatched."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-nude flex items-center justify-center font-heading font-semibold text-espresso text-sm">
+          S
+          </div>
+          <div>
+          <div class="text-sm font-semibold">
+            Sofia Martinez
+          </div>
+          <div class="text-xs text-espresso/50">
+            Lash Extensions Client
+          </div>
+          </div>
+        </div>
+        </div>
+        <div class="scroll-reveal bg-white rounded-2xl p-7 shadow-sm card-hover" style="transition-delay:0.1s;">
+        <div class="flex gap-1 mb-4"><i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i>
+        </div>
+        <p class="text-sm text-espresso/70 leading-relaxed mb-5 italic">"Best gel nails I've ever had! Three weeks later and they still look flawless. This is my forever salon now."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gold/30 flex items-center justify-center font-heading font-semibold text-espresso text-sm">
+          A
+          </div>
+          <div>
+          <div class="text-sm font-semibold">
+            Alessia Chen
+          </div>
+          <div class="text-xs text-espresso/50">
+            Gel Nails Regular
+          </div>
+          </div>
+        </div>
+        </div>
+        <div class="scroll-reveal bg-white rounded-2xl p-7 shadow-sm card-hover" style="transition-delay:0.2s;">
+        <div class="flex gap-1 mb-4"><i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i> <i data-lucide="star" class="star-gold fill-current" style="width:16px;height:16px;"></i>
+        </div>
+        <p class="text-sm text-espresso/70 leading-relaxed mb-5 italic">"The facial skincare treatment left my skin glowing for days. The whole experience feels so luxurious and personal."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-cream flex items-center justify-center font-heading font-semibold text-espresso text-sm">
+          M
+          </div>
+          <div>
+          <div class="text-sm font-semibold">
+            Maya Johnson
+          </div>
+          <div class="text-xs text-espresso/50">
+            Skincare Devotee
+          </div>
+          </div>
+        </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <!-- Pricing Packages -->
+    <section id="pricing" class="py-20 md:py-28 bg-white">
+      <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center mb-16 scroll-reveal"><span class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-3 block">Investment In You</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-semibold text-espresso mb-4">Beauty Packages</h2>
+        <p class="text-espresso/60 max-w-lg mx-auto">Choose your level of indulgence. Every package includes a complimentary consultation.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6 items-stretch"><!-- Starter -->
+        <div class="scroll-reveal bg-cream rounded-2xl p-8 card-hover flex flex-col">
+        <div class="mb-6"><span class="text-xs font-semibold tracking-[0.2em] uppercase text-gold">Starter</span>
+          <div class="mt-3 flex items-baseline gap-1"><span class="font-heading text-4xl font-semibold text-espresso">$89</span> <span class="text-sm text-espresso/50">/session</span>
+          </div>
+        </div>
+        <p class="text-sm text-espresso/60 mb-6">Perfect introduction to luxury beauty care.</p>
+        <ul class="space-y-3 mb-8 flex-1">
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Classic Gel Manicure</li>
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Brow Shaping</li>
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Express Facial</li>
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Complimentary Tea</li>
+        </ul><a href="https://wa.me/1234567890?text=Hi!%20I%27d%20like%20to%20book%20the%20Starter%20package" target="_blank" rel="noopener noreferrer" class="block text-center border-2 border-gold text-gold font-medium py-3 rounded-full hover:bg-gold hover:text-white transition-all"> Book Starter </a>
+        </div>
+        <!-- Premium (Featured) -->
+        <div class="scroll-reveal bg-espresso rounded-2xl p-8 card-hover flex flex-col relative overflow-hidden" style="transition-delay:0.1s;">
+        <div class="absolute top-4 right-4 bg-gold text-white text-xs font-semibold px-3 py-1 rounded-full">
+          Most Popular
+        </div>
+        <div class="mb-6"><span class="text-xs font-semibold tracking-[0.2em] uppercase text-gold">Premium</span>
+          <div class="mt-3 flex items-baseline gap-1"><span class="font-heading text-4xl font-semibold text-white">$159</span> <span class="text-sm text-white/50">/session</span>
+          </div>
+        </div>
+        <p class="text-sm text-white/60 mb-6">The complete luxury beauty experience.</p>
+        <ul class="space-y-3 mb-8 flex-1">
+          <li class="flex items-center gap-2 text-sm text-white/80"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Premium Gel Nails + Art</li>
+          <li class="flex items-center gap-2 text-sm text-white/80"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Classic Lash Extensions</li>
+          <li class="flex items-center gap-2 text-sm text-white/80"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Brow Lamination + Tint</li>
+          <li class="flex items-center gap-2 text-sm text-white/80"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Hydrating Facial</li>
+          <li class="flex items-center gap-2 text-sm text-white/80"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Champagne Welcome</li>
+        </ul><a href="https://wa.me/1234567890?text=Hi!%20I%27d%20like%20to%20book%20the%20Premium%20package" target="_blank" rel="noopener noreferrer" class="block text-center gold-shine text-white font-medium py-3 rounded-full hover:opacity-90 transition-all"> Book Premium </a>
+        </div><!-- VIP -->
+        <div class="scroll-reveal bg-cream rounded-2xl p-8 card-hover flex flex-col" style="transition-delay:0.2s;">
+        <div class="mb-6"><span class="text-xs font-semibold tracking-[0.2em] uppercase text-gold">VIP Beauty</span>
+          <div class="mt-3 flex items-baseline gap-1"><span class="font-heading text-4xl font-semibold text-espresso">$279</span> <span class="text-sm text-espresso/50">/session</span>
+          </div>
+        </div>
+        <p class="text-sm text-espresso/60 mb-6">Ultimate head-to-toe pampering experience.</p>
+        <ul class="space-y-3 mb-8 flex-1">
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Everything in Premium</li>
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Volume Lash Upgrade</li>
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Anti-Aging Facial</li>
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Scalp Massage</li>
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Private Suite + Robe</li>
+          <li class="flex items-center gap-2 text-sm text-espresso/70"><i data-lucide="check" class="text-gold" style="width:16px;height:16px;"></i> Luxury Gift Bag</li>
+        </ul><a href="https://wa.me/1234567890?text=Hi!%20I%27d%20like%20to%20book%20the%20VIP%20Beauty%20package" target="_blank" rel="noopener noreferrer" class="block text-center border-2 border-gold text-gold font-medium py-3 rounded-full hover:bg-gold hover:text-white transition-all"> Book VIP </a>
+        </div>
+      </div>
+      </div>
+    </section><!-- Instagram Showcase -->
+    <section class="py-20 md:py-28 bg-cream">
+      <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center mb-12 scroll-reveal"><span class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-3 block">Follow Our Journey</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-semibold text-espresso mb-4">@maisonbeaute</h2>
+        <p class="text-espresso/60">Daily beauty inspiration on Instagram</p>
+      </div>
+      <div class="grid grid-cols-3 md:grid-cols-6 gap-3">
+        <div class="scroll-reveal aspect-square rounded-xl bg-gradient-to-br from-nude to-gold/30 flex items-center justify-center cursor-pointer hover:scale-105 transition-transform"><i data-lucide="sparkles" class="text-gold/60" style="width:20px;height:20px;"></i>
+        </div>
+        <div class="scroll-reveal aspect-square rounded-xl bg-gradient-to-br from-gold/20 to-cream flex items-center justify-center cursor-pointer hover:scale-105 transition-transform" style="transition-delay:0.05s;"><i data-lucide="heart" class="text-gold/60" style="width:20px;height:20px;"></i>
+        </div>
+        <div class="scroll-reveal aspect-square rounded-xl bg-gradient-to-br from-cream to-nude/60 flex items-center justify-center cursor-pointer hover:scale-105 transition-transform" style="transition-delay:0.1s;"><i data-lucide="camera" class="text-gold/60" style="width:20px;height:20px;"></i>
+        </div>
+        <div class="scroll-reveal aspect-square rounded-xl bg-gradient-to-br from-nude/40 to-gold/20 flex items-center justify-center cursor-pointer hover:scale-105 transition-transform" style="transition-delay:0.15s;"><i data-lucide="star" class="text-gold/60" style="width:20px;height:20px;"></i>
+        </div>
+        <div class="scroll-reveal aspect-square rounded-xl bg-gradient-to-br from-gold/30 to-nude/40 flex items-center justify-center cursor-pointer hover:scale-105 transition-transform" style="transition-delay:0.2s;"><i data-lucide="gem" class="text-gold/60" style="width:20px;height:20px;"></i>
+        </div>
+        <div class="scroll-reveal aspect-square rounded-xl bg-gradient-to-br from-cream to-gold/20 flex items-center justify-center cursor-pointer hover:scale-105 transition-transform" style="transition-delay:0.25s;"><i data-lucide="instagram" class="text-gold/60" style="width:20px;height:20px;"></i>
+        </div>
+      </div>
+      <div class="text-center mt-8 scroll-reveal"><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gold font-medium hover:text-espresso transition-colors"> <i data-lucide="instagram" style="width:18px;height:18px;"></i> Follow on Instagram </a>
+      </div>
+      </div>
+    </section><!-- Contact Section -->
+    <section id="contact" class="py-20 md:py-28 bg-espresso text-white">
+      <div class="max-w-6xl mx-auto px-5">
+      <div class="text-center mb-16 scroll-reveal"><span class="text-xs font-semibold tracking-[0.25em] uppercase text-gold mb-3 block">Get In Touch</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-semibold mb-4">Ready to Glow?</h2>
+        <p class="text-white/60 max-w-lg mx-auto">Book your appointment in seconds via WhatsApp or visit us at our studio.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-10">
+        <div class="scroll-reveal space-y-6"><a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 bg-white/10 rounded-2xl p-5 hover:bg-white/15 transition-colors group">
+          <div class="w-12 h-12 rounded-full gold-shine flex items-center justify-center flex-shrink-0"><i data-lucide="message-circle" class="text-white" style="width:22px;height:22px;"></i>
+          </div>
+          <div>
+          <div class="font-semibold mb-0.5">
+            Book on WhatsApp
+          </div>
+          <div class="text-sm text-white/50">
+            Instant response · Same day appointments
+          </div>
+          </div><i data-lucide="arrow-right" class="ml-auto text-gold opacity-0 group-hover:opacity-100 transition-opacity" style="width:18px;height:18px;"></i> </a> <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 bg-white/10 rounded-2xl p-5 hover:bg-white/15 transition-colors group">
+          <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0"><i data-lucide="instagram" class="text-white" style="width:22px;height:22px;"></i>
+          </div>
+          <div>
+          <div class="font-semibold mb-0.5">
+            @maisonbeaute
+          </div>
+          <div class="text-sm text-white/50">
+            Follow us for daily inspiration
+          </div>
+          </div><i data-lucide="arrow-right" class="ml-auto text-gold opacity-0 group-hover:opacity-100 transition-opacity" style="width:18px;height:18px;"></i> </a>
+        <div class="flex items-center gap-4 bg-white/10 rounded-2xl p-5">
+          <div class="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center flex-shrink-0"><i data-lucide="map-pin" class="text-white" style="width:22px;height:22px;"></i>
+          </div>
+          <div>
+          <div class="font-semibold mb-0.5" id="contact-address">
+            123 Elegance Avenue, Beverly Hills, CA 90210
+          </div>
+          <div class="text-sm text-white/50" id="contact-hours">
+            Mon–Sat: 9AM – 8PM · Sun: 10AM – 5PM
+          </div>
+          </div>
+        </div>
+        </div><!-- Map Placeholder -->
+        <div class="scroll-reveal rounded-2xl overflow-hidden bg-white/10 aspect-video md:aspect-auto flex items-center justify-center" style="transition-delay:0.1s;">
+        <div class="text-center p-8">
+          <div class="w-16 h-16 mx-auto rounded-full bg-white/10 flex items-center justify-center mb-4"><i data-lucide="map" class="text-gold" style="width:28px;height:28px;"></i>
+          </div>
+          <div class="font-heading text-lg mb-2">
+          Find Us on Google Maps
+          </div>
+          <p class="text-sm text-white/50 mb-4">Beverly Hills, California</p><a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-gold hover:text-white transition-colors"> Open in Maps <i data-lucide="external-link" style="width:14px;height:14px;"></i> </a>
+        </div>
+        </div>
+      </div>
+      </div>
+    </section><!-- Footer -->
+    <footer class="bg-espresso border-t border-white/10 py-10">
+      <div class="max-w-6xl mx-auto px-5">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left">
+        <div class="font-heading text-xl font-semibold text-white mb-1" id="footer-logo">
+          Maison Beauté
+        </div>
+        <p class="text-sm text-white/40">Luxury beauty care for the modern woman</p>
+        </div>
+        <div class="flex items-center gap-4"><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition-colors"> <i data-lucide="instagram" class="text-white" style="width:18px;height:18px;"></i> </a> <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition-colors"> <i data-lucide="message-circle" class="text-white" style="width:18px;height:18px;"></i> </a> <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold transition-colors"> <i data-lucide="facebook" class="text-white" style="width:18px;height:18px;"></i> </a>
+        </div>
+      </div>
+      <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/30"><span>© 2024 Maison Beauté. All rights reserved.</span>
+        <div class="flex gap-4"><span>Privacy Policy</span> <span>Terms of Service</span>
+        </div>
+      </div>
+      </div>
+    </footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
